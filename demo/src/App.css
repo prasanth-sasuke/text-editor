@@ -1,0 +1,171 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.App-header {
+  margin-bottom: 30px;
+}
+
+.App-header h1 {
+  color: white;
+  margin-bottom: 10px;
+  font-size: 2.5em;
+}
+
+.App-header p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.2em;
+}
+
+.App-main {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.demo-section {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.demo-section h2 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.8em;
+}
+
+.browser-support {
+  text-align: left;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.browser-support p {
+  margin: 8px 0;
+  color: #333;
+}
+
+.component-demo {
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  background: #f8f9fa;
+}
+
+.component-demo h3 {
+  margin-top: 0;
+  color: #555;
+}
+
+.hook-demo {
+  text-align: left;
+}
+
+.hook-controls {
+  margin-bottom: 20px;
+}
+
+.hook-controls button {
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.record-btn {
+  background: #28a745;
+  color: white;
+}
+
+.record-btn:hover {
+  background: #218838;
+}
+
+.stop-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.stop-btn:hover {
+  background: #c82333;
+}
+
+.clear-btn {
+  background: #6c757d;
+  color: white;
+}
+
+.clear-btn:hover {
+  background: #5a6268;
+}
+
+.hook-status {
+  background: #e9ecef;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.hook-status p {
+  margin: 5px 0;
+  color: #333;
+}
+
+.hook-results {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 6px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.hook-results h4 {
+  margin-top: 0;
+  color: #333;
+}
+
+.result-item {
+  padding: 8px;
+  margin: 5px 0;
+  background: white;
+  border-radius: 4px;
+  border-left: 3px solid #667eea;
+}
+
+.clear-error-btn {
+  background: #dc3545;
+  color: white;
+  margin-top: 10px;
+}
+
+.clear-error-btn:hover {
+  background: #c82333;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .App {
+    padding: 10px;
+  }
+  
+  .App-header h1 {
+    font-size: 2em;
+  }
+  
+  .demo-section {
+    padding: 20px;
+  }
+  
+  .hook-controls button {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+} 
