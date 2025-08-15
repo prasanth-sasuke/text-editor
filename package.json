@@ -1,8 +1,8 @@
 {
-  "name": "@lakshmiprasanth/react-voice-to-text",
-  "version": "1.0.2",
+  "name": "@prasanth-sasuke/text-editor",
+  "version": "1.0.0",
   "type": "module",
-  "description": "A modern React package for voice-to-text conversion with real-time speech recognition and file upload support",
+  "description": "A modern React text editor with voice input support and rich text formatting capabilities",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "module": "lib/index.esm.js",
@@ -50,27 +50,29 @@
   },
   "keywords": [
     "react",
+    "text-editor",
+    "rich-text",
+    "voice-input",
     "speech-to-text",
     "voice-recognition",
-    "speech-recognition",
-    "audio-to-text",
-    "web-speech-api",
     "typescript",
     "react-hooks",
     "react-components",
     "frontend",
-    "browser"
+    "browser",
+    "ms-word-like",
+    "content-editable"
   ],
   "author": "Lakshmi prasanth <prasanthsathasivam2002@gmail.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/prasanth-sasuke/react-voice-to-text.git"
+    "url": "https://github.com/prasanth-sasuke/text-editor.git"
   },
   "bugs": {
-    "url": "https://github.com/prasanth-sasuke/react-voice-to-text/issues"
+    "url": "https://github.com/prasanth-sasuke/text-editor/issues"
   },
-  "homepage": "https://github.com/prasanth-sasuke/react-voice-to-text#readme",
+  "homepage": "https://github.com/prasanth-sasuke/text-editor#readme",
   "engines": {
     "node": ">=16.0.0"
   },
